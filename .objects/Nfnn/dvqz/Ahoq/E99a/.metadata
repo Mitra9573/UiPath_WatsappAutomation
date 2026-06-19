@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Google",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "E99aZqXpmUSB_Xekd2-spQ",
+  "Reference": "QlkPs9OTFket1IGaiVlm9Q/E99aZqXpmUSB_Xekd2-spQ",
+  "ParentRef": "QlkPs9OTFket1IGaiVlm9Q/AhoqLMA6Y0mlhnqZqpvTlg",
+  "Created": "2025-04-02T06:23:36.8995204Z",
+  "Updated": "2025-04-02T06:23:36.8995204Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="P8yPp83uwESUcVX6Rthdxg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="web.whatsapp.com" DesignTimeRectangle="161, 393, 478, 72" DesignTimeScaleFactor="1" FuzzySelectorArgument="&lt;webctrl type='' class='x78zum5 xdl72j9 xdt5ytf x1iyjqo2 xl56j7k xeuugli x1cbfl22' parentid='pane-side' tag='DIV' aaname='' check:innerText='Vamsi&amp;#xA;11:35 pm&amp;#xA;Draft: &amp;#xA;hi' /&gt;" Guid="82bb9cc7-cf38-4d30-ac97-f303e165ad43" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(12) WhatsApp' /&gt;" SearchSteps="FuzzySelector" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e9f010dd-9df6-4a7e-9895-689e1ecb582f" CvElementArea="93, 401, 55, 53" CvType="Icon" DesignTimeRectangle="97, 404, 49, 49" FuzzySelectorArgument="&lt;webctrl type='' parentid='pane-side' tag='SPAN' class='' aaname='' check:text='default-contact-refreshed' /&gt;" Guid="eac58daa-4483-4445-9b93-01c8e61394ce" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADUAAAA1CAYAAADh5qNwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAALjSURBVGhD3ZpvbtNAEMV7O27BDbgDd+AI3ILvfECoKIWoSlqUthRSAjSkBZoCQoN+ljbazHpjZzxxo33SU2R7/7wXr2dn1z6QAnGgT5QAd1O3i3u5+ngrZydzGb/7IsPDKxm8+rQix5znOuUo7w0XU4v5Ui5O53L0eirHb77K6fBGzkd3cvn+j0wn/+TzuazIMee5TjnKU4/6tOOBTqa+zX7J6GhWCZsc/0wMtCX1qE87tEe7XWAyxT/KEBoNruXDyX0isgtpj3Zp33rntjZ1ebaQ4eFMLsbLRJAnaZ9+6G9btDa1vPtb/Xvjt98TAbsk/dEv/bdFK1M/bn5XUYtxrzvtg/RL/+hog0ZTNER0Ilrpzvok/aOjjbGNprjl/EMPbSgQHehpGoobTTGWH2rI5YgedG1C1hRRp++g0Jbo2hQVa00xPxBOdWP7RPTl5rFaU9zeXc9DXYm+3DBMTFWpz+A6aWQfic66lCoxRe7lmfq8fLGU58/m8vTJtPrlWJexskqpjmbawropxihJpa5sJSYeP5ok5LwuayV69bO1Zor03yuE5wwFet0x9KI7xpopZmzr8kGT4aaNxOS6rmMhetEdY2WKFajn0NMm6qjrWInueAW9MsXSmpWormClNlBHXcdKdKM/McWegWeO1zT8PIMFutGfmGIiY+9AV7CSQKCNxPQKFBDd8US8MkX26xUkAnMR0NMQRDf6E1NsX+nCXgwTsLeZmOjv1VQf7NUUdyemvu7FWlOezxTim6JfyAV1XQuzz5RH9GsykmNXc9no13WeshoKpL51eGbnqS4ZRS50b0urqWxG0SX38zJlTXKzuR+wZuldh16g5dnamKUD63qqKSVqS4upxvVUl5UvgsKy3ULr89S48gXeexS7ZKs9ClDkbhIobt8PFLlDC4rbSw8o7q0HKPL9FCjuTWJAce98A4p7Ox+jqO8oYhT3xUuMor5N0ijqK7I6FPO9376hSFP/Ad+hENVvzZTVAAAAAElFTkSuQmCC" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b4fcc5de16a5a04bb2c3eb900c6475c6.png" xmlns="">0mt6vjaN8rUGCFMYEmullSA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

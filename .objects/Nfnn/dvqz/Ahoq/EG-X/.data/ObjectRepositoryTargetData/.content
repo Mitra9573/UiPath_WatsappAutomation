@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tkpnXp47EU26kuX9sfu7cA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="573a8758-287b-47c9-b480-b7cc5308ac1c" CvTextArea="392, 365, 21, 10" CvType="AnyWordGroup" DesignTimeRectangle="394, 365, 20, 11" DesignTimeScaleFactor="0.8333333730697632" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='wob_hm' tag='SPAN' type='' class='' /&gt;" Guid="63448b0c-ecc9-448d-9db0-bdb30c23d75c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='nellore temperature - Google Search' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="573a8758-287b-47c9-b480-b7cc5308ac1c" CvTextArea="347, 365, 66, 11" CvTextArgument="Humidity: 57%" CvType="Text" DesignTimeRectangle="350, 364, 75, 14" FullSelectorArgument="&lt;webctrl aaname='Humidity: ' parentid='wob_wc' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Humidity: ' parentid='wob_wc' tag='DIV' type='' class='' check:innerText='Humidity: 57%' /&gt;" Guid="0e72ee5f-1e7c-483f-b754-532d7b92bdb8" SearchSteps="Selector, FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2aabe8350d9a952aababd36df47a7667.png" xmlns="">0F-9j1Hj_y0qmH2v4140Sog</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="i69FceLrUUK_yDVvMhOXdw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="web.whatsapp.com" CVScreenId="3b5996a6-672f-4388-985d-381d215902b4" CvTextArea="179, 431, 58, 18" CvType="AnyWordGroup" DesignTimeRectangle="182, 432, 436, 20" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='pane-side' tag='SPAN' type='' class='x1iyjqo2 x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft x1rg5ohu xnpuxes' /&gt;" Guid="96a99900-5c7b-4b39-afad-8161966e29dd" ScopeSelectorArgument="&lt;html app='chrome.exe' title='(12) WhatsApp' /&gt;" SearchSteps="FuzzySelector, CV" Version="V5" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="3b5996a6-672f-4388-985d-381d215902b4" CvTextArea="159, 407, 47, 16" CvTextArgument="Vamsi" CvType="Text" DesignTimeRectangle="161, 406, 45, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Vamsi' parentid='pane-side' tag='SPAN' type='' class='x1iyjqo2 x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft x1rg5ohu x1jchvi3 xjb2p0i xo1l8bm x17mssa0 x1ic7a3i xnpuxes' check:innerText='Vamsi' /&gt;" Guid="0bed6759-8507-4cd4-95f0-5e433fa96938" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="57313ed38ca2a738389a17978600dbd2.png" xmlns="">0tKRyw9fMSkGfGMd9V4oJvA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

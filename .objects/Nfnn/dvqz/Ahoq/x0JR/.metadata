@@ -1,0 +1,13 @@
+﻿{
+  "Name": "default-contact-refresh…",
+  "Type": "Element",
+  "Id": "x0JRfK9h6USR3yjfcKVr0Q",
+  "Reference": "QlkPs9OTFket1IGaiVlm9Q/x0JRfK9h6USR3yjfcKVr0Q",
+  "ParentRef": "QlkPs9OTFket1IGaiVlm9Q/AhoqLMA6Y0mlhnqZqpvTlg",
+  "Created": "2026-06-16T18:19:53.6691565Z",
+  "Updated": "2026-06-16T18:19:53.6691565Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.2.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
